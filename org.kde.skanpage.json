@@ -227,8 +227,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/ksanecore-26.08.3.tar.xz",
-                    "sha256": "360f87193ed6dd6729e67ce09096df1743f892e13db43b6e03b02a8a036524dd",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/ksanecore-26.12.0.tar.xz",
+                    "sha256": "7fb79840d0a68e1eaa654d029920bc2269158031f7eb88038edd2dd323cc36f2",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -376,8 +376,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/skanpage-26.08.3.tar.xz",
-                    "sha256": "f2c753349f8d9e49114ed037615baab54948a528ca7f464f730b7099e19a8e6f",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/skanpage-26.12.0.tar.xz",
+                    "sha256": "3171ac6d4222b9eef9911bc7a674fbd5a5b348980ba829f5babd000b2f2065d1",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
